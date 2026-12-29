@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{TITLE}}｜FocusDensya</title>
+  <meta name="description" content="{{DESCRIPTION}}">
+  <link rel="canonical" href="https://focusdensya.zhangshifeng.dev/ja/guide/{{SLUG}}/">
+  <meta name="apple-itunes-app" content="app-id=6790793992">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="{{TITLE}}">
+  <meta property="og:description" content="{{DESCRIPTION}}">
+  <meta property="og:url" content="https://focusdensya.zhangshifeng.dev/ja/guide/{{SLUG}}/">
+  <meta property="og:image" content="https://focusdensya.zhangshifeng.dev/assets/og-ja.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="../../../styles.css">
+  <link rel="stylesheet" href="../../../home.css">
+  <link rel="icon" href="../../../app-icon.png"><link rel="apple-touch-icon" href="../../../app-icon.png">
+  <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"{{TITLE}}","description":"{{DESCRIPTION}}","datePublished":"{{YYYY-MM-DD}}","dateModified":"{{YYYY-MM-DD}}","inLanguage":"ja","author":{"@type":"Person","name":"Shifeng Zhang"},"mainEntityOfPage":"https://focusdensya.zhangshifeng.dev/ja/guide/{{SLUG}}/"}
+  </script>
+</head>
+<body>
+  <header class="shell topbar"><a class="brand" href="../../"><img class="brand-mark" src="../../../app-icon.png" alt="" width="34" height="34">FocusDensya</a><nav class="languages"><a href="../">ガイド一覧</a></nav></header>
+  <main class="shell document">
+    <p class="eyebrow">ガイド</p><h1>{{TITLE}}</h1>
+    <p class="lede">{{ANSWER_FIRST_SUMMARY}}</p>
+    <div class="doc-meta"><span>更新：<time datetime="{{YYYY-MM-DD}}">{{YYYY年M月D日}}</time></span></div>
+    <article class="content">
+      <h2>{{HEADING}}</h2>
+      <p>{{BODY}}</p>
+      <div class="notice"><strong>FocusDensya</strong> は、集中する時間を電車の旅に変えるiPhoneアプリです。
+        <p class="cta"><a class="button" href="https://apps.apple.com/jp/app/id6790793992?pt=128653551&amp;ct=guide_{{TOPIC}}&amp;mt=8">App Storeでダウンロード</a></p></div>
+    </article>
+  </main>
+  <footer><div class="shell">© 2026 Shifeng Zhang · <a href="../../">ホーム</a> · <a href="../../support/">サポート</a> · <a href="../../privacy/">プライバシーポリシー</a></div></footer>
+</body>
+</html>

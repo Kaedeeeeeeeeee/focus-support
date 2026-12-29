@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>集中と勉強のガイド｜FocusDensya</title>
+  <meta name="description" content="{{DESCRIPTION}}">
+  <link rel="canonical" href="https://focusdensya.zhangshifeng.dev/ja/guide/">
+  <link rel="stylesheet" href="../../styles.css">
+  <link rel="icon" href="../../app-icon.png"><link rel="apple-touch-icon" href="../../app-icon.png">
+</head>
+<body>
+  <header class="shell topbar"><a class="brand" href="../"><img class="brand-mark" src="../../app-icon.png" alt="" width="34" height="34">FocusDensya</a></header>
+  <main class="shell document">
+    <p class="eyebrow">ガイド</p><h1>集中と勉強のガイド</h1>
+    <article class="content">
+      <h2><a href="{{SLUG}}/">{{TITLE}}</a></h2>
+      <p>{{DESCRIPTION}}</p>
+    </article>
+  </main>
+  <footer><div class="shell">© 2026 Shifeng Zhang · <a href="../">ホーム</a> · <a href="../support/">サポート</a> · <a href="../privacy/">プライバシーポリシー</a></div></footer>
+</body>
+</html>
