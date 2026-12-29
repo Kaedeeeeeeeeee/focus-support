@@ -15,9 +15,8 @@ served by GitHub Pages at https://focusdensya.zhangshifeng.dev/.
 - `index.html`: the Japanese home page again, with `/ja/` as canonical. Never
   edit it directly: change `ja/index.html`, then run `python3 tools/sync-root.py`.
 - `styles.css` is shared; `home.css` is for the home pages.
-- `templates/`: starting points for Japanese guide articles. With the first
-  article, create `ja/guide/index.html` and `ja/guide/<slug>/index.html`, link
-  the guide from `ja/index.html`, and add both URLs to `sitemap.xml`. Give each
+- `ja/guide/`: Japanese guide articles. For a new one, start from `templates/`,
+  link it from `ja/guide/index.html`, and add its URL to `sitemap.xml`. Give each
   article its own App Store campaign value (`ct=guide_<topic>`).
 
 When the text of a home page changes, update the JSON-LD in the same file and
