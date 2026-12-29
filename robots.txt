@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://focusdensya.zhangshifeng.dev/sitemap.xml
