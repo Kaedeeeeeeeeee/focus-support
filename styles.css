@@ -193,6 +193,10 @@ h1::after {
   overflow-wrap: anywhere;
 }
 
+.content table { width: 100%; margin: 1.2em 0; border-collapse: collapse; font-size: 0.95rem; }
+.content th, .content td { padding: 10px 12px; border: 1px solid var(--divider); text-align: left; vertical-align: top; }
+.content th { background: var(--surface); }
+
 .notice {
   margin: 28px 0 0;
   padding: 16px 18px;
